@@ -1,9 +1,4 @@
-- SDE Intern @ myCBSEguide
-- Mentee @ Amazon ML School
-- CF Expert, CodeChef 5 Star, LC Knight
-- Full Stack & AI (personal projects with 500+ users)
-- DSA/CP Lead @ GDG Bennett University
-- Placement Coordinator @ Bennett University
+full stack developer who loves data structures & algorithms, machine learning, and competitive programming (codeforces expert, codechef 5 star, leetcode knight). previously worked as an SDE intern at myCBSEguide. have deployed projects with 500+ users across tech stacks.
 
-apart from this, you might see me running a 5k or playing chess.
-connect: akshat2006pandey@gmail.com ✌️
+know more, 
+akshatpandeyportfolio.netlify.app
