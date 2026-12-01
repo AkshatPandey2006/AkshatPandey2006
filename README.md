@@ -1,1 +1,1 @@
-portfolio, akshatpandeyportfolio.netlify.app
+portfolio: akshatpandeyportfolio.netlify.app
