@@ -87,16 +87,9 @@ A MERN social platform connecting language learners and tutors through video cal
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 
-**Core:** DSA · Machine Learning · System Design · OS · OOP · DBMS · Computer Networks
+**Core:** DSA · Machine Learning · System Design 
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AkshatPandey2006&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshatPandey2006&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
-</p>
+**Fundamentals:** OS · OOP · DBMS · Computer Networks
 
 ---
 
